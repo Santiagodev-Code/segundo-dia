@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensaje de amistad</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+    <div>
+        <h1>Haz clic en el boton para ver el mensaje</h1>
+        <button id="FriendButton">Mostrar mensaje</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+scrip
+document.getElementById('FriendButton').addEventListener('click', function() {
+    Swal.fire({
+        title: "¡Amistad!",
+        text: "La amsitad es un tesoro invaluable! ¡Gracisa por ser mi amigo",
+        icon: "success",
+        confirmButtonText: "cerrar"
+    });
+});
